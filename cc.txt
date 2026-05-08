@@ -1,0 +1,4 @@
+cloud computing is popularly know for the ease of accessing computaional power remotely.
+In cloud computing, PAAS - platform as a service
+SAAS - Software as a service
+IAAS - Infrastructure as a service
